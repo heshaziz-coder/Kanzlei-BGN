@@ -1509,11 +1509,13 @@ section {
   text-align: center;
 }
 
-/* ── HERO MOBIL: Seitenabstand links/rechts (Desktop bleibt bündig) ── */
+/* ── HERO: Text berührt nie den Rand – Seitenabstand auf allen Breiten ── */
+.hero-outer{ padding-left:var(--pad) !important; padding-right:var(--pad) !important; }
 @media(max-width:768px){
   .hero-outer{ margin:0 !important; padding:0 var(--pad) !important; }
   .hero-left-content{ width:100% !important; padding-left:0 !important; padding-right:0 !important; }
   .hero-left-content .hero-sub br{ display:none; }
+  .hero-left-content h1{ font-size:min(2.8rem, calc((100vw - 2 * var(--pad)) / 7.8)) !important; }
 }
 </style>
 </head>
